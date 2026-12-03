@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว | Portfolio สุกฤตา ธำรงพุทธิกุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pink:{50:'#fff5f8',100:'#ffe4ec',200:'#fecdd9',300:'#fda4b8',400:'#fb7185',500:'#f43f5e'}},fontFamily:{sans:['Prompt','sans-serif']}}}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-pink-50 text-gray-700">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-pink-500 text-lg">🌸 Sukrita Portfolio</a>
+    <nav class="hidden md:flex gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden text-2xl text-pink-500" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 flex flex-col gap-1 text-sm">
+    <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+    <a href="about.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+    <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+    <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-bold text-gray-800 text-center">ประวัติส่วนตัว</h1>
+  <p class="text-center text-gray-500 mt-2">รู้จักฉันให้มากขึ้น</p>
+
+  <!-- ข้อมูลส่วนตัว -->
+  <section class="grid md:grid-cols-5 gap-8 mt-10 items-start">
+    <div class="md:col-span-2">
+      <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/บรรยากาศการเรียน: images/about.jpg -->
+      <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/800x800/ffe4ec/f43f5e?text=About'">
+    </div>
+    <div class="md:col-span-3 bg-white rounded-3xl shadow p-6 md:p-8">
+      <h2 class="text-xl font-semibold text-pink-500 mb-4">ข้อมูลทั่วไป</h2>
+      <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+        <div><dt class="text-gray-400">ชื่อ-นามสกุล</dt><dd class="font-medium">สุกฤตา ธำรงพุทธิกุล</dd></div>
+        <div><dt class="text-gray-400">โรงเรียน</dt><dd class="font-medium">เตรียมอุดมศึกษาพัฒนาการรัชดา</dd></div>
+        <div><dt class="text-gray-400">ระดับชั้น</dt><dd class="font-medium">มัธยมศึกษาปีที่ 6</dd></div>
+        <div><dt class="text-gray-400">สาขาที่สนใจ</dt><dd class="font-medium">คณะมนุษยศาสตร์ สาขาภาษาญี่ปุ่นธุรกิจ</dd></div>
+      </dl>
+
+      <h2 class="text-xl font-semibold text-pink-500 mt-8 mb-4">ข้อมูลการศึกษา</h2>
+      <ul class="space-y-3 text-sm">
+        <li class="flex justify-between gap-4 border-b border-pink-100 pb-2"><span>ม.4 – ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</span><span class="text-gray-400 whitespace-nowrap">ปัจจุบัน</span></li>
+        <li class="flex justify-between gap-4 border-b border-pink-100 pb-2"><span>ม.1 – ม.3 (ใส่ชื่อโรงเรียนเดิมของคุณ)</span><span class="text-gray-400 whitespace-nowrap">25XX – 25XX</span></li>
+      </ul>
+      <div class="mt-6 flex items-center gap-4 bg-pink-50 rounded-2xl p-4">
+        <div class="text-4xl font-bold text-pink-500"><!-- แก้เกรดเฉลี่ยจริงตรงนี้ -->3.85</div>
+        <div><p class="font-medium">เกรดเฉลี่ยสะสม (GPAX)</p><p class="text-xs text-gray-400">ตัวเลขตัวอย่าง กรุณาแก้ไขเป็นเกรดจริง</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statement of Purpose -->
+  <section class="mt-12 bg-white rounded-3xl shadow p-6 md:p-10">
+    <h2 class="text-xl font-semibold text-pink-500 mb-4">Statement of Purpose</h2>
+    <div class="space-y-4 text-gray-600 leading-relaxed">
+      <p>ฉันหลงใหลในภาษาและวัฒนธรรมญี่ปุ่นมาตั้งแต่ช่วงมัธยมต้น จากการดูอนิเมะและเรียนรู้ภาษาด้วยตัวเอง ทำให้เห็นว่าภาษาไม่ได้เป็นเพียงเครื่องมือสื่อสาร แต่เป็นสะพานเชื่อมความเข้าใจระหว่างผู้คน</p>
+      <p>ฉันเลือกศึกษาต่อสาขาภาษาญี่ปุ่นธุรกิจ เพราะต้องการผสานทักษะภาษาเข้ากับความรู้ด้านการสื่อสารทางธุรกิจ เพื่อทำงานเป็นผู้ประสานงานระหว่างองค์กรไทยและญี่ปุ่นในอนาคต</p>
+      <p class="text-sm text-gray-400">* ข้อความตัวอย่าง กรุณาปรับเป็นเรื่องราวและเป้าหมายของคุณเอง</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="mt-12">
+    <h2 class="text-xl font-semibold text-pink-500 mb-6 text-center">ทักษะความสามารถ</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">🇯🇵</div><p class="font-medium mt-2">ภาษาญี่ปุ่น</p><p class="text-xs text-gray-400">ระดับ N4 (ตัวอย่าง)</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">🇬🇧</div><p class="font-medium mt-2">ภาษาอังกฤษ</p><p class="text-xs text-gray-400">สื่อสารได้ดี</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">🎤</div><p class="font-medium mt-2">การนำเสนอ</p><p class="text-xs text-gray-400">พูดและนำเสนอหน้าชั้น</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">💻</div><p class="font-medium mt-2">คอมพิวเตอร์</p><p class="text-xs text-gray-400">Canva, Office</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">🤝</div><p class="font-medium mt-2">ทำงานเป็นทีม</p><p class="text-xs text-gray-400">ประสานงานกับเพื่อน</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">🎨</div><p class="font-medium mt-2">ความคิดสร้างสรรค์</p><p class="text-xs text-gray-400">ออกแบบสื่อ</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">📚</div><p class="font-medium mt-2">ค้นคว้าข้อมูล</p><p class="text-xs text-gray-400">ทำโครงงานวิชาการ</p></div>
+      <div class="bg-white rounded-2xl shadow p-5 text-center"><div class="text-4xl">⏰</div><p class="font-medium mt-2">บริหารเวลา</p><p class="text-xs text-gray-400">รับผิดชอบงานตรงเวลา</p></div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-pink-100 border-t border-pink-200">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-600">
+    <div class="flex flex-wrap justify-center gap-4 mb-3">
+      <a href="index.html" class="hover:text-pink-500">หน้าแรก</a><a href="about.html" class="hover:text-pink-500">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-pink-500">ผลงาน</a><a href="activities.html" class="hover:text-pink-500">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+    </div>
+    <p>© 2026 สุกฤตา ธำรงพุทธิกุล | Student Portfolio (TCAS)</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+</script>
+</body>
+</html>

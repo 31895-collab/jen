@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงานและโครงงาน | Portfolio สุกฤตา ธำรงพุทธิกุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pink:{50:'#fff5f8',100:'#ffe4ec',200:'#fecdd9',300:'#fda4b8',400:'#fb7185',500:'#f43f5e'}},fontFamily:{sans:['Prompt','sans-serif']}}}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-pink-50 text-gray-700">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-pink-500 text-lg">🌸 Sukrita Portfolio</a>
+    <nav class="hidden md:flex gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden text-2xl text-pink-500" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 flex flex-col gap-1 text-sm">
+    <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+    <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ผลงาน</a>
+    <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+    <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-bold text-gray-800 text-center">ผลงานและโครงงาน</h1>
+  <p class="text-center text-gray-500 mt-2">รวมผลงานวิชาการและกิจกรรมสร้างสรรค์</p>
+
+  <!-- ปุ่มกรอง -->
+  <div class="flex flex-wrap justify-center gap-2 mt-8" id="filters">
+    <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm bg-pink-500 text-white">ทั้งหมด</button>
+    <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm bg-white text-gray-600 border border-pink-200 hover:bg-pink-100">วิชาการ</button>
+    <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm bg-white text-gray-600 border border-pink-200 hover:bg-pink-100">กิจกรรม/สร้างสรรค์</button>
+  </div>
+
+  <!-- Grid -->
+  <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="academic">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 1: images/project1.jpg -->
+      <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 1" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+1'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">วิชาการ</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">โครงงานศึกษาวัฒนธรรมญี่ปุ่นกับการใช้ชีวิตประจำวัน</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">ศึกษาเปรียบเทียบมารยาทและวัฒนธรรมการใช้ชีวิตของญี่ปุ่นกับไทย โดยสำรวจจากแหล่งข้อมูลและสัมภาษณ์ผู้ที่เคยอาศัยอยู่ในญี่ปุ่น พร้อมนำเสนอเป็นรายงานและสไลด์ภาษาญี่ปุ่นเบื้องต้น</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="academic">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 2: images/project2.jpg -->
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 2" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+2'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">วิชาการ</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">รายงานการอ่านและวิเคราะห์วรรณกรรมญี่ปุ่นแปล</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">อ่านและวิเคราะห์ตัวละคร แก่นเรื่อง และบริบททางสังคมของวรรณกรรมญี่ปุ่นฉบับแปลไทย จัดทำเป็นรายงานฉบับเต็ม 20 หน้า (ข้อมูลตัวอย่าง)</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="academic">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 3: images/project3.jpg -->
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 3" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+3'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">วิชาการ</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">สมุดสรุปคำศัพท์และไวยากรณ์ภาษาญี่ปุ่น N5–N4</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">จัดทำสมุดสรุปคำศัพท์ ไวยากรณ์ และตัวอย่างประโยคแบ่งตามบท เพื่อใช้ทบทวนและแบ่งปันให้เพื่อนที่เรียนภาษาญี่ปุ่นด้วยกัน</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="creative">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 4: images/project4.jpg -->
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 4" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+4'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">โครงการจำลองธุรกิจเล็กๆ ของนักเรียน</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">ทำงานเป็นทีมวางแผนและจำลองการขายสินค้าในงานโรงเรียน รับผิดชอบด้านการตลาดและการสื่อสารกับลูกค้า สรุปกำไรและบทเรียนที่ได้</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="creative">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 5: images/project5.jpg -->
+      <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 5" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+5'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">ออกแบบสื่อนำเสนอโรงเรียนสองภาษา</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">ออกแบบโปสเตอร์และสไลด์แนะนำโรงเรียนเป็นภาษาไทย-ญี่ปุ่น สำหรับต้อนรับแขกจากโรงเรียนในต่างประเทศ ด้วยโปรแกรม Canva</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+
+    <article class="project-card bg-white rounded-2xl overflow-hidden shadow hover:shadow-lg transition" data-category="creative">
+      <!-- เปลี่ยนเป็นรูปปกผลงาน 6: images/project6.jpg -->
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="ผลงาน 6" class="card-img w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+6'">
+      <div class="p-5">
+        <span class="text-xs px-2 py-1 rounded-full bg-pink-100 text-pink-500">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="card-title font-semibold text-gray-800 mt-2">จัดบูธวัฒนธรรมญี่ปุ่นงานโรงเรียน</h3>
+        <p class="card-desc text-sm text-gray-500 mt-1">เป็นหัวหน้าทีมจัดบูธเผยแพร่วัฒนธรรมญี่ปุ่น มีกิจกรรมเขียนชื่อด้วยตัวอักษรญี่ปุ่นและเกมทายคำศัพท์ มีผู้เข้าร่วมกว่า 200 คน (ข้อมูลตัวอย่าง)</p>
+        <button class="detail-btn mt-4 text-sm text-pink-500 font-medium hover:underline">ดูรายละเอียด →</button>
+      </div>
+    </article>
+  </div>
+</main>
+
+<!-- ===== MODAL ===== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative">
+    <button id="modalClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-pink-500 text-xl shadow" aria-label="ปิด">✕</button>
+    <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-3xl">
+    <div class="p-6">
+      <h3 id="modalTitle" class="text-xl font-semibold text-gray-800"></h3>
+      <p id="modalDesc" class="text-gray-600 mt-3 leading-relaxed"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-pink-100 border-t border-pink-200">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-600">
+    <div class="flex flex-wrap justify-center gap-4 mb-3">
+      <a href="index.html" class="hover:text-pink-500">หน้าแรก</a><a href="about.html" class="hover:text-pink-500">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-pink-500">ผลงาน</a><a href="activities.html" class="hover:text-pink-500">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+    </div>
+    <p>© 2026 สุกฤตา ธำรงพุทธิกุล | Student Portfolio (TCAS)</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+// กรองผลงาน
+const btns=document.querySelectorAll('.filter-btn'), cards=document.querySelectorAll('.project-card');
+btns.forEach(b=>b.addEventListener('click',()=>{
+  const f=b.dataset.filter;
+  btns.forEach(x=>{x.className='filter-btn px-5 py-2 rounded-full text-sm bg-white text-gray-600 border border-pink-200 hover:bg-pink-100'});
+  b.className='filter-btn px-5 py-2 rounded-full text-sm bg-pink-500 text-white';
+  cards.forEach(c=>c.classList.toggle('hidden', f!=='all' && c.dataset.category!==f));
+}));
+
+// Modal
+const modal=document.getElementById('modal');
+cards.forEach(c=>c.querySelector('.detail-btn').addEventListener('click',()=>{
+  const img=document.getElementById('modalImg');
+  img.src=c.querySelector('.card-img').src;
+  img.onerror=function(){this.onerror=null;this.src='https://placehold.co/1200x675/ffe4ec/f43f5e?text=Project'};
+  document.getElementById('modalTitle').textContent=c.querySelector('.card-title').textContent;
+  document.getElementById('modalDesc').textContent=c.querySelector('.card-desc').textContent;
+  modal.classList.remove('hidden');
+}));
+const closeModal=()=>modal.classList.add('hidden');
+document.getElementById('modalClose').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อ | Portfolio สุกฤตา ธำรงพุทธิกุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pink:{50:'#fff5f8',100:'#ffe4ec',200:'#fecdd9',300:'#fda4b8',400:'#fb7185',500:'#f43f5e'}},fontFamily:{sans:['Prompt','sans-serif']}}}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-pink-50 text-gray-700">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-pink-500 text-lg">🌸 Sukrita Portfolio</a>
+    <nav class="hidden md:flex gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden text-2xl text-pink-500" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 flex flex-col gap-1 text-sm">
+    <a href="index.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">หน้าแรก</a>
+    <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+    <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+    <a href="contact.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">ติดต่อ</a>
+  </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+  <h1 class="text-3xl font-bold text-gray-800 text-center">ติดต่อฉัน</h1>
+  <p class="text-center text-gray-500 mt-2">สนใจพูดคุยหรือสอบถามเพิ่มเติม ติดต่อได้ตามช่องทางด้านล่าง</p>
+
+  <div class="grid md:grid-cols-2 gap-8 mt-10">
+    <!-- ช่องทางติดต่อ -->
+    <section class="bg-white rounded-3xl shadow p-6 md:p-8">
+      <h2 class="text-xl font-semibold text-pink-500 mb-5">ช่องทางการติดต่อ</h2>
+      <ul class="space-y-4 text-sm">
+        <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-lg">✉️</span><div><p class="text-gray-400 text-xs">อีเมล</p><p class="font-medium">sukrita.example@email.com <!-- แก้เป็นอีเมลจริง --></p></div></li>
+        <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-lg">📞</span><div><p class="text-gray-400 text-xs">เบอร์โทรศัพท์</p><p class="font-medium">08X-XXX-XXXX <!-- แก้เป็นเบอร์จริง --></p></div></li>
+        <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-lg">💬</span><div><p class="text-gray-400 text-xs">Line</p><p class="font-medium">@sukrita.example <!-- แก้เป็นไอดีไลน์จริง --></p></div></li>
+        <li class="flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-lg">📷</span><div><p class="text-gray-400 text-xs">Instagram</p><p class="font-medium">@sukrita.example <!-- แก้เป็นไอดี IG จริง --></p></div></li>
+      </ul>
+      <div class="mt-8 text-center">
+        <p class="text-sm text-gray-500 mb-2">สแกน QR Code เพื่อเพิ่มเพื่อนใน Line</p>
+        <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/line-qr.png -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~example" alt="QR Code Line" class="w-40 h-40 mx-auto aspect-square object-cover rounded-xl border-4 border-pink-100" onerror="this.onerror=null;this.src='https://placehold.co/300x300/ffe4ec/f43f5e?text=QR+Code'">
+      </div>
+    </section>
+
+    <!-- ฟอร์ม -->
+    <section class="bg-white rounded-3xl shadow p-6 md:p-8">
+      <h2 class="text-xl font-semibold text-pink-500 mb-5">ส่งข้อความถึงฉัน</h2>
+      <form id="contactForm" class="space-y-4">
+        <div><label class="block text-sm mb-1" for="name">ชื่อ</label><input id="name" type="text" required class="w-full rounded-xl border border-pink-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300"></div>
+        <div><label class="block text-sm mb-1" for="email">อีเมล</label><input id="email" type="email" required class="w-full rounded-xl border border-pink-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300"></div>
+        <div><label class="block text-sm mb-1" for="msg">ข้อความ</label><textarea id="msg" rows="5" required class="w-full rounded-xl border border-pink-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300"></textarea></div>
+        <button type="submit" class="w-full py-3 rounded-full bg-pink-500 text-white font-medium hover:bg-pink-400 transition">ส่งข้อความ</button>
+        <p id="formOk" class="hidden text-center text-sm text-pink-500">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ 🌸</p>
+      </form>
+      <p class="text-xs text-gray-400 mt-4">* ฟอร์มนี้เป็นตัวอย่างหน้าเว็บ ยังไม่ได้เชื่อมระบบส่งอีเมลจริง (ใช้บริการอย่าง Formspree หรือ EmailJS เพิ่มได้ภายหลัง)</p>
+    </section>
+  </div>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-pink-100 border-t border-pink-200">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-600">
+    <div class="flex flex-wrap justify-center gap-4 mb-3">
+      <a href="index.html" class="hover:text-pink-500">หน้าแรก</a><a href="about.html" class="hover:text-pink-500">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-pink-500">ผลงาน</a><a href="activities.html" class="hover:text-pink-500">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+    </div>
+    <p>© 2026 สุกฤตา ธำรงพุทธิกุล | Student Portfolio (TCAS)</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  document.getElementById('formOk').classList.remove('hidden');
+  e.target.reset();
+});
+</script>
+</body>
+</html>
