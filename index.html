@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>หน้าแรก | Portfolio สุกฤตา ธำรงพุทธิกุล</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{pink:{50:'#fff5f8',100:'#ffe4ec',200:'#fecdd9',300:'#fda4b8',400:'#fb7185',500:'#f43f5e'}},fontFamily:{sans:['Prompt','sans-serif']}}}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-pink-50 text-gray-700">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-pink-500 text-lg">🌸 Sukrita Portfolio</a>
+    <nav class="hidden md:flex gap-1 text-sm">
+      <a href="index.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">หน้าแรก</a>
+      <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+      <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden text-2xl text-pink-500" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden bg-white border-t border-pink-100 px-4 py-3 flex flex-col gap-1 text-sm">
+    <a href="index.html" class="px-4 py-2 rounded-full bg-pink-500 text-white">หน้าแรก</a>
+    <a href="about.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ประวัติส่วนตัว</a>
+    <a href="projects.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ผลงาน</a>
+    <a href="activities.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">กิจกรรม/เกียรติบัตร</a>
+    <a href="contact.html" class="px-4 py-2 rounded-full text-gray-600 hover:bg-pink-100">ติดต่อ</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+  <div class="order-2 md:order-1">
+    <p class="text-pink-400 font-medium mb-2">ยินดีต้อนรับสู่ Portfolio ของฉัน</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-gray-800 leading-tight">สุกฤตา<br>ธำรงพุทธิกุล</h1>
+    <p class="mt-4 text-gray-600">นักเรียนโรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา<br>สนใจศึกษาต่อ <span class="font-semibold text-pink-500">คณะมนุษยศาสตร์ สาขาวิชาภาษาญี่ปุ่นธุรกิจ</span></p>
+    <p class="mt-3 text-gray-500 text-sm">รักการเรียนรู้ภาษาและวัฒนธรรมญี่ปุ่น พร้อมนำทักษะภาษามาต่อยอดสู่การทำงานด้านธุรกิจระหว่างประเทศ</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="projects.html" class="px-6 py-3 rounded-full bg-pink-500 text-white font-medium shadow hover:bg-pink-400 transition">ดูผลงานของฉัน</a>
+      <a href="contact.html" class="px-6 py-3 rounded-full bg-white text-pink-500 border border-pink-300 font-medium hover:bg-pink-100 transition">ติดต่อฉัน</a>
+    </div>
+  </div>
+  <div class="order-1 md:order-2 flex justify-center">
+    <div class="w-64 h-64 md:w-96 md:h-96 rounded-full p-2 bg-gradient-to-br from-pink-200 to-white shadow-xl">
+      <!-- เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: image/rer.jpg -->
+      <img src="image/rer.jpg" alt="รูปโปรไฟล์" class="w-full h-full rounded-full object-cover aspect-square" onerror="this.onerror=null;this.src='https://placehold.co/800x800/ffe4ec/f43f5e?text=Profile'">
+    </div>
+  </div>
+</section>
+
+<!-- ===== ผลงานเด่น ===== -->
+<section class="bg-white py-14">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-center text-gray-800">ผลงานเด่น</h2>
+    <p class="text-center text-gray-500 mt-2">ตัวอย่างผลงานที่ภูมิใจนำเสนอ</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+      <article class="rounded-2xl overflow-hidden bg-pink-50 shadow hover:shadow-lg transition">
+        <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 1: images/project1.jpg -->
+        <img src="image/tanabata.jpg" alt="ผลงานเด่น 1" class="w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+1'">
+        <div class="p-5"><h3 class="font-semibold text-gray-800">โครงงานศึกษาวัฒนธรรมญี่ปุ่นกับการใช้ชีวิตประจำวัน</h3><p class="text-sm text-gray-500 mt-1">โครงงานวิชาการ ภาษาญี่ปุ่น</p></div>
+      </article>
+      <article class="rounded-2xl overflow-hidden bg-pink-50 shadow hover:shadow-lg transition">
+        <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 2: images/project2.jpg -->
+        <img src="image/LINE_ALBUM_ปาริชาต 12.10.69_261203_1.jpg" alt="ผลงานเด่น 2" class="w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+2'">
+        <div class="p-5"><h3 class="font-semibold text-gray-800">โครงการจำลองธุรกิจเล็กๆ ของนักเรียน</h3><p class="text-sm text-gray-500 mt-1">กิจกรรม/สร้างสรรค์</p></div>
+      </article>
+      <article class="rounded-2xl overflow-hidden bg-pink-50 shadow hover:shadow-lg transition">
+        <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 3: images/project3.jpg -->
+        <img src="image/LINE_ALBUM_ปาริชาต 12.10.69_261203_2.jpg" alt="ผลงานเด่น 3" class="w-full aspect-video object-cover" onerror="this.onerror=null;this.src='https://placehold.co/800x450/ffe4ec/f43f5e?text=Project+3'">
+        <div class="p-5"><h3 class="font-semibold text-gray-800">ออกแบบสื่อนำเสนอโรงเรียนสองภาษา</h3><p class="text-sm text-gray-500 mt-1">กิจกรรม/สร้างสรรค์</p></div>
+      </article>
+    </div>
+    <div class="text-center mt-10"><a href="projects.html" class="text-pink-500 font-medium hover:underline">ดูผลงานทั้งหมด →</a></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-pink-100 border-t border-pink-200 mt-0">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-gray-600">
+    <div class="flex flex-wrap justify-center gap-4 mb-3">
+      <a href="index.html" class="hover:text-pink-500">หน้าแรก</a><a href="about.html" class="hover:text-pink-500">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-pink-500">ผลงาน</a><a href="activities.html" class="hover:text-pink-500">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-pink-500">ติดต่อ</a>
+    </div>
+    <p>© 2026 สุกฤตา ธำรงพุทธิกุล | Student Portfolio (TCAS)</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+</script>
+</body>
+</html>
